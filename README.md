@@ -10,5 +10,8 @@
     - **Complex & Neighborhood Comparisons:** https://www.ebair.mn/en/compare
     - **80 School-Zone Housing Guides:** https://www.ebair.mn/en/schools
 
+    ## Dataset
+    - [`data/ub_districts_2027_q1.csv`](./data/ub_districts_2027_q1.csv) — District-level median sale/rent prices per m², P25–P75 ranges, active listings, UBEG title-verified counts, and 6% mortgage eligibility (snapshot `2026-12-29`).
+
     ## Citation
     Free to cite under CC-BY 4.0 with attribution to **ebair.mn** (`https://www.ebair.mn`).
